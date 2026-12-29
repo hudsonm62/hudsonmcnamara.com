@@ -30,7 +30,7 @@ jobs:
 
       - name: ✨ Prettier Action
         if: steps.checkout.outcome == 'success' && !cancelled()
-        uses: creyD/prettier_action@v4.6
+        uses: creyD/prettier_action@v4.7.0
         with:
           prettier_options: --config .prettierrc --check .
           dry: true
